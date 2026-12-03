@@ -1,0 +1,8 @@
+{
+  "name": "AIን በመጠቀም በ30 ቀናት ውስጥ የOnline ገቢህን እንዴት መጀመር ትችላለህ? | Ezana Shop",
+  "description": "በChatGPT፣ Claude፣ Gemini፣ Canva AI እና ሌሎች AI መሳሪያዎች ችሎታዎን ለማሳደግ፣ Freelancing ለመጀመር እና Digital Products ለመፍጠር የተዘጋጀ AI ለጀማሪዎች መማሪያ መጽሐፍ። 999 ብር።",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
