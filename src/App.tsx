@@ -794,7 +794,7 @@ export default function App() {
             <details>
               <summary>ጥያቄ ቢኖረኝስ?</summary>
               <p>
-                በ<a href="tel:+251993009400">0993009400</a> Ezana Shopን ያግኙ።
+                በ<a href="tel:+251915508167">0915508167</a> Ezana Shopን ያግኙ።
               </p>
             </details>
           </div>
@@ -816,8 +816,7 @@ export default function App() {
 
           <footer>
             <p>
-              <b>EZANA SHOP</b> &nbsp;Smart Solutions. Real Growth. ·{' '}
-              <a href="tel:+251993009400">0993009400</a>
+              <b>EZANA SHOP</b> &nbsp;Smart Solutions. Real Growth.
             </p>
             <p className="footer-disclaimer">
               ይህ ገጽ የገቢ ዋስትና አይሰጥም፤ ውጤት በእያንዳንዱ ሰው ጥረትና ተግባር ላይ ይወሰናል። ChatGPT፣
