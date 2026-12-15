@@ -49,7 +49,7 @@ export default function App() {
 
   const handleBuyClick = () => {
     if (typeof window !== 'undefined' && typeof window.fbq === 'function') {
-      window.fbq('track', 'InitiateCheckout', { value: 999, currency: 'ETB' });
+      window.fbq('track', 'InitiateCheckout', { value: 299, currency: 'ETB' });
     }
   };
 
@@ -57,7 +57,7 @@ export default function App() {
     if (typeof window !== 'undefined' && typeof window.fbq === 'function') {
       window.fbq('track', 'ViewContent', {
         content_name: 'AI 30-Day Online Income eBook',
-        value: 999,
+        value: 299,
         currency: 'ETB',
       });
     }
@@ -186,7 +186,7 @@ export default function App() {
             EZANA SHOP
           </a>
           <a className="mini buy" href={buyHref} onClick={handleBuyClick}>
-            ይግዙ · 999 ብር
+            ይግዙ · 299 ብር
           </a>
         </div>
       </div>
@@ -208,7 +208,7 @@ export default function App() {
             </p>
             <div className="cta">
               <a className="btn buy" href={buyHref} onClick={handleBuyClick}>
-                አሁን ይግዙ <small>999 ብር</small>
+                አሁን ይግዙ <small>299 ብር</small>
                 <ArrowIcon />
               </a>
               <p className="under">
@@ -719,7 +719,7 @@ export default function App() {
             />
             <h3>AIን በመጠቀም በ30 ቀናት ውስጥ የOnline ገቢህን እንዴት መጀመር ትችላለህ?</h3>
             <p className="amt g">
-              999<small>ብር</small>
+              299<small>ብር</small>
             </p>
             <p className="once">አንድ ጊዜ ክፍያ · ዲጂታል መጽሐፍ (eBook)</p>
             <ul>
@@ -729,7 +729,7 @@ export default function App() {
               <li>Daily Planner፣ Weekly Planner፣ Income Tracker እና Goal Tracker</li>
             </ul>
             <a className="btn buy" href={buyHref} onClick={handleBuyClick}>
-              አሁን ይግዙ <small>999 ብር</small>
+              አሁን ይግዙ <small>299 ብር</small>
               <ArrowIcon />
             </a>
           </div>
@@ -809,7 +809,7 @@ export default function App() {
               የሚመራዎት ፕሪሚየም መመሪያ ነው።
             </p>
             <a className="btn buy" href={buyHref} onClick={handleBuyClick}>
-              አሁን ይግዙ <small>999 ብር</small>
+              አሁን ይግዙ <small>299 ብር</small>
               <ArrowIcon />
             </a>
           </div>
@@ -830,7 +830,7 @@ export default function App() {
 
       <div className={`sticky${showSticky ? ' show' : ''}`} id="sticky">
         <div>
-          <b>999 ብር</b>አንድ ጊዜ ክፍያ
+          <b>299 ብር</b>አንድ ጊዜ ክፍያ
         </div>
         <a className="btn buy" href={buyHref} onClick={handleBuyClick}>
           አሁን ይግዙ
